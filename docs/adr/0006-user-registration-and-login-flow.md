@@ -2,6 +2,7 @@
 
 - **Status:** Accepted
 - **Date:** 2026-11-21
+- **Amended:** 2026-11-21, before implementation. There is no user name field: the user name is the email, so it stays unique and the standard ASP.NET Identity login works unchanged (Decisions 3, 4 and 5).
 - **Related:** [0003](0003-web-client-authentication-via-bff.md) (the BFF is the web client's OIDC client), [0005](0005-envoy-as-edge-proxy-and-api-gateway.md) (Envoy routes and checks tokens; this ADR makes its token check deny-by-default and replaces the SPA catch-all route with an explicit list)
 
 ## Context
@@ -85,12 +86,21 @@ These are the same protections Duende.BFF applies to its `/bff/login` and `/sign
 
 The existing login page (`/account/login`) gets a "Create an account" link to `/account/register`. The link carries the same `returnUrl` the login page received, so the authorization request survives the detour. The SPA can also send users straight to registration through `/bff/register` (`prompt=create`), skipping the login page.
 
+**Users sign in with their email address.** Because the user name *is* the email (Decision 4), the login page's sign-in code (`SignInManager.PasswordSignInAsync(username, …)`, lockout on failure) stays exactly as it is. Only the form changes: the field is labelled "Email" and uses `type="email"`, and the error message reads "Invalid email or password". This also applies to the seeded administrators, whose user name becomes their configured email.
+
 ### 4. The registration page lives in the SSO and finishes the authorization request
 
 A new Razor page `Pages/Account/Register` in the SSO, at `/account/register`, configured as `IdentityServerOptions.UserInteraction.CreateAccountUrl` so that `prompt=create` lands on it:
 
 - **Anonymous.** It is marked `[AllowAnonymous]`, like the login page. If the user is already signed in, it redirects to the `returnUrl` (or the SSO home page) instead of showing the form.
-- **Fields:** user name, email, first name, last name, password and password confirmation.
+- **Fields:** email, first name, last name, password and password confirmation. There is no user name field.
+- **The user name is the email.** The page sets `UserName = Email`. This keeps ASP.NET Identity's defaults intact:
+  - `UserName` must be unique (a unique index on `NormalizedUserName` and a check in `UserValidator`), and so must the email, so one value satisfies both;
+  - the email's characters are within Identity's default `AllowedUserNameCharacters` (ASCII letters, digits and `-._@+`);
+  - the standard password sign-in by user name works without changes (Decision 3);
+  - no custom validator, profile service or migration is needed.
+
+  The person's display name is "First Last", stored as the `name` claim. Display names are not unique; two people may both be "Jan Kowalski".
 - **Validation:**
   - ASP.NET Identity's default password rules (at least 6 characters, upper case, lower case, digit and non-alphanumeric), and `IdentityOptions.User.RequireUniqueEmail = true`;
   - field lengths the same as `ConfigurationUser` (the administrator model), so seeded and self-registered users obey the same limits;
@@ -101,7 +111,7 @@ A new Razor page `Pages/Account/Register` in the SSO, at `/account/register`, co
 - **Signing in.** On success the page signs the new user in with `SignInManager.SignInAsync` (the same SSO session cookie the login page issues, authentication method `pwd`), raises IdentityServer's `UserLoginSuccessEvent`, and redirects to `returnUrl`.
   - If `returnUrl` is an authorization request (the normal case), IdentityServer continues it: it sees a signed-in user, issues an authorization code and redirects to the client's `redirect_uri`. The BFF redeems the code with its PKCE `code_verifier` and client secret and creates its session. **No second login is needed**, and the user is in the chat right after submitting the form.
   - If there is no authorization context (someone opened `/account/register` directly), the user is signed in to the SSO and lands on the SSO home page.
-- **Errors** from `IdentityResult` (duplicate user name or email, weak password) are shown on the form, which is re-rendered with the entered values except the passwords.
+- **Errors** from `IdentityResult` (email already registered, weak password) are shown on the form, which is re-rendered with the entered values except the passwords.
 
 #### Why the registration page does not return tokens itself
 
@@ -116,8 +126,8 @@ The page signs the user in and hands control back to the authorization request; 
 | Where | Value | Source |
 |---|---|---|
 | `sub` | ASP.NET Identity user id (GUID) | `openid` identity resource |
-| `preferred_username` | user name | user row, `profile` identity resource |
-| `name` | "First Last" | user claim, `profile` identity resource |
+| `name` | "First Last" (display name; not unique) | user claim, `profile` identity resource |
+| `preferred_username` | email (the Identity user name) | user row, `profile` identity resource; Duende's default |
 | `given_name`, `family_name` | first and last name | user claims, `profile` identity resource |
 | `email` | email address | user row, `email` identity resource |
 | `email_verified` | `false` | user row (`EmailConfirmed = false`), `email` identity resource |
@@ -126,7 +136,9 @@ The page signs the user in and hands control back to the authorization request; 
 
 - **Scopes are per client, not per user.** Every registered user who signs in through `chatty-web-client` gets the scopes that client allows and requests: `openid`, `profile` and `chatty:read`. Nothing has to be assigned to the user, which is why one scope is enough for now.
 - **`email` is added to `chatty-web-client`'s `AllowedScopes`**, so the BFF can show the address and later flows (email confirmation) have it.
-- **The access token carries `preferred_username`.** It is added to the `chatty-api` API resource's `UserClaims`, so Messenger can show who sent a message without calling the SSO. All other profile data stays in the ID token and the user-info endpoint, out of access tokens.
+- **`preferred_username` is the email, as Duende issues it by default** from the Identity `UserName`. It is unique, but it is personal data, so it stays in the ID token and the user-info endpoint and is **not** added to access tokens. The implementation checks that `name` is issued once, as "First Last", and is not replaced by the user name.
+- **Services identify users by `sub`, never by name or email.** `name` is for display only and not unique; the email may change once email management exists.
+- **The access token carries `name`.** It is added to the `chatty-api` API resource's `UserClaims`, so Messenger can show who sent a message without calling the SSO. All other profile data stays in the ID token and the user-info endpoint, out of access tokens.
 - When per-user permissions are needed (moderators, administrators acting through the API), they become roles or claims added by a later ADR, together with the scopes and Envoy rules that check them.
 
 ### 6. Email confirmation and 2FA are left out on purpose
@@ -141,7 +153,7 @@ Registration is an anonymous form that writes to the database and now also signs
 
 - **Rate limits in Envoy.** The public listener gets stricter `local_ratelimit` limits on `POST /account/register`, `POST /account/login`, `GET /bff/login` and `GET /bff/register` than on other routes. This is configuration in `lds.yaml`, consistent with ADR 0005's "Envoy does rate limits".
 - **Lockout** stays on for login (`lockoutOnFailure: true`, ASP.NET Identity defaults: 5 failures, 5 minutes).
-- **Accepted for now:** registration reveals whether a user name or email is taken. This is needed for a useful error message without email confirmation. Once email confirmation exists, the email case can show a neutral message instead.
+- **Accepted for now:** registration reveals whether an email is already registered. This is needed for a useful error message without email confirmation. Once email confirmation exists, the email case can show a neutral message instead.
 - **Not now:** CAPTCHA or proof-of-work. Recorded as follow-up.
 
 ### 8. URLs are lowercase, so Envoy's routes match
@@ -223,14 +235,15 @@ Until the BFF exists, the pages work with any authorization code client (for exa
 - **The SPA's routes move under `/app/*`,** and its entry page and assets are served from `/`, `/assets/*` and `/favicon.ico`. The web client's router and Vite configuration follow this when the BFF serves it.
 - **The BFF gets `/bff/register`** next to `/bff/login`, and its anonymous endpoints must implement the protections in Decision 2.
 - **The SSO's UI grows a page,** and the login page gets a link. The user-creation code is shared with `Bootstrap.Users`.
-- **Configuration changes:** `email` in `chatty-web-client`'s allowed scopes and `preferred_username` in `chatty-api`'s user claims, in `appsettings.Development.json` and in every target that seeds the SSO configuration. The existing `Bootstrap` seeding already syncs changed scopes and claims into an existing database.
+- **Configuration changes:** `email` in `chatty-web-client`'s allowed scopes and `name` in `chatty-api`'s user claims, in `appsettings.Development.json` and in every target that seeds the SSO configuration. The existing `Bootstrap` seeding already syncs changed scopes and claims into an existing database.
+- **Seeded administrators move to email user names.** `ConfigurationUser.UserName` is removed; seeding finds administrators by email and sets an existing administrator's `UserName` to its email if it differs, so the local administrator keeps working on an existing database.
 - **No database migration** is expected: user claims use the existing `AspNetUserClaims` table, and `ApplicationUser` gets no new columns.
 - **Deployment targets:** no new service, port or configuration key; Aspire and compose are unaffected beyond the SSO's own configuration values.
 
 ### Follow-up work
 
 - [ ] Implementation plan for this ADR (registration page, `CreateAccountUrl` and `prompt=create`, login page link, shared user creation, configuration, tests).
-- [ ] Integration tests with `WebApplicationFactory`: register inside an authorization request and receive a code without a second login; `prompt=create` lands on the registration page; duplicate user name and email; weak password; invalid `returnUrl` is dropped; posted role field is ignored; registered user has no `Administrator` role.
+- [ ] Integration tests with `WebApplicationFactory`: register inside an authorization request and receive a code without a second login; `prompt=create` lands on the registration page; duplicate email rejected while a duplicate first and last name is accepted; login by email; `name` is "First Last", `preferred_username` is the email, and the access token carries `name` but not the email; weak password; invalid `returnUrl` is dropped; posted role field is ignored; registered user has no `Administrator` role.
 - [ ] `deploy/shared/envoy/lds.yaml`: deny-by-default `jwt_authn` rules, the anonymous list, and rate limits on the registration and login endpoints.
 - [ ] Add a note to ADR 0005's route table pointing to this ADR.
 - [ ] BFF: `/bff/register`, and the anonymous-endpoint protections in Decision 2 (when the BFF is built, ADR 0003).
