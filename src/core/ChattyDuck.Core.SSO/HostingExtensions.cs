@@ -1,6 +1,7 @@
 using System.Globalization;
 using System.Net;
 using Duende.IdentityServer;
+using ChattyDuck.Core.SSO.Accounts;
 using ChattyDuck.Core.SSO.Configurations;
 using ChattyDuck.Core.SSO.Data;
 using ChattyDuck.Core.SSO.Models;
@@ -82,9 +83,17 @@ internal static class HostingExtensions
         builder.Services.AddDbContext<ApplicationDbContext>(options =>
             options.UseNpgsql(identityConnectionString));
 
-        builder.Services.AddIdentity<ApplicationUser, IdentityRole>()
+        builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
+            {
+                // The email is the user name (ADR 0006), and an email may belong to only one account. Password rules
+                // and lockout stay on ASP.NET Identity's defaults.
+                options.User.RequireUniqueEmail = true;
+            })
             .AddEntityFrameworkStores<ApplicationDbContext>()
             .AddDefaultTokenProviders();
+
+        // Creates local accounts for both the registration page and the administrator seeding (ADR 0006).
+        builder.Services.AddScoped<UserAccountService>();
 
         // ASP.NET Identity's application cookie has its own redirect paths, used when an SSO page that needs a
         // signed-in user (for example /grants) is opened directly. They default to /Account/..., which would miss

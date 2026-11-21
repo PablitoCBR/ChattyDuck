@@ -131,12 +131,14 @@ public class ConfigurationScope
     public IReadOnlyCollection<string> UserClaims { get; set; } = Array.Empty<string>();
 }
 
+/// <summary>
+/// A seeded administrator. There is no separate user name: the email is the user name (ADR 0006), so administrators
+/// sign in with their email like every other user.
+/// </summary>
 public class ConfigurationUser
 {
-    [Required, MinLength(1), MaxLength(100)]
-    public required string UserName { get; set; }
-
-    [Required, EmailAddress]
+    // 256 is the length of ASP.NET Identity's Email and UserName columns.
+    [Required, EmailAddress, MaxLength(256)]
     public required string Email { get; set; }
 
     [Required, MinLength(1), MaxLength(100)]

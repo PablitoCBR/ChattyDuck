@@ -1,6 +1,5 @@
-using System.Security.Claims;
+using ChattyDuck.Core.SSO.Accounts;
 using ChattyDuck.Core.SSO.Models;
-using Duende.IdentityModel;
 using Microsoft.AspNetCore.Identity;
 
 namespace ChattyDuck.Core.SSO.Configurations;
@@ -17,6 +16,7 @@ public static partial class Bootstrap
             var logger = serviceProvider.GetRequiredService<ILogger<Users>>();
             var userManager = serviceProvider.GetRequiredService<UserManager<ApplicationUser>>();
             var roleManager = serviceProvider.GetRequiredService<RoleManager<IdentityRole>>();
+            var accounts = serviceProvider.GetRequiredService<UserAccountService>();
 
             if (configuration.Administrators.Count == 0)
             {
@@ -30,11 +30,12 @@ public static partial class Bootstrap
 
             foreach (var admin in configuration.Administrators)
             {
-                var user = userManager.FindByNameAsync(admin.UserName).GetAwaiter().GetResult();
+                // Administrators are identified by email, like every other user (ADR 0006: the user name is the email).
+                var user = userManager.FindByEmailAsync(admin.Email).GetAwaiter().GetResult();
 
                 if (user is null)
                 {
-                    user = CreateUser(userManager, admin, logger);
+                    user = CreateUser(accounts, admin, logger);
 
                     if (user is null)
                     {
@@ -43,7 +44,12 @@ public static partial class Bootstrap
                 }
                 else
                 {
-                    logger.LogInformation("Administrator user {UserName} already exists.", admin.UserName);
+                    logger.LogInformation("Administrator user {Email} already exists.", admin.Email);
+
+                    if (!EnsureUserNameIsEmail(userManager, user, logger))
+                    {
+                        continue;
+                    }
                 }
 
                 EnsureUserInRole(userManager, user, AdministratorRole, logger);
@@ -68,49 +74,49 @@ public static partial class Bootstrap
             return result.Succeeded;
         }
 
-        private static ApplicationUser? CreateUser(UserManager<ApplicationUser> userManager, ConfigurationUser admin, ILogger logger)
+        private static ApplicationUser? CreateUser(UserAccountService accounts, ConfigurationUser admin, ILogger logger)
         {
             if (string.IsNullOrWhiteSpace(admin.Password))
             {
-                logger.LogError("Skipping administrator user {UserName} because no password is configured.", admin.UserName);
+                logger.LogError("Skipping administrator user {Email} because no password is configured.", admin.Email);
                 return null;
             }
 
-            logger.LogInformation("Creating administrator user {UserName}.", admin.UserName);
+            logger.LogInformation("Creating administrator user {Email}.", admin.Email);
 
-            var newUser = new ApplicationUser
+            var result = accounts.CreateAsync(new NewUserAccount(admin.Email, admin.FirstName, admin.LastName, admin.Password))
+                .GetAwaiter().GetResult();
+
+            if (!result.Succeeded)
             {
-                UserName = admin.UserName,
-                Email = admin.Email,
-                EmailConfirmed = false
-            };
-
-            var userCreationResult = userManager.CreateAsync(newUser, admin.Password).GetAwaiter().GetResult();
-
-            if (!userCreationResult.Succeeded)
-            {
-                logger.LogCritical("Failed to create administrator user {UserName}. Errors: {Errors}", admin.UserName, string.Join(", ", userCreationResult.Errors.Select(e => e.Description)));
+                logger.LogCritical("Failed to create administrator user {Email}. Errors: {Errors}", admin.Email, string.Join(", ", result.Result.Errors.Select(e => e.Description)));
                 return null;
             }
 
-            logger.LogInformation("Administrator user {UserName} created successfully.", admin.UserName);
+            logger.LogInformation("Administrator user {Email} created successfully.", admin.Email);
+            return result.User;
+        }
 
-            var claimSetupResult = userManager.AddClaimsAsync(newUser, [
-                new Claim(JwtClaimTypes.Name, $"{admin.FirstName} {admin.LastName}"),
-                new Claim(JwtClaimTypes.GivenName, admin.FirstName),
-                new Claim(JwtClaimTypes.FamilyName, admin.LastName),
-            ]).GetAwaiter().GetResult();
-
-            if (claimSetupResult.Succeeded)
+        /// <summary>
+        /// Administrators seeded before ADR 0006 have a separate user name (for example "DevelopmentAdministrator").
+        /// Their user name is changed to their email, so they sign in with their email like every other user.
+        /// </summary>
+        private static bool EnsureUserNameIsEmail(UserManager<ApplicationUser> userManager, ApplicationUser user, ILogger logger)
+        {
+            if (string.Equals(user.UserName, user.Email, StringComparison.OrdinalIgnoreCase))
             {
-                logger.LogInformation("Claims for administrator user {UserName} set up successfully.", admin.UserName);
-            }
-            else
-            {
-                logger.LogCritical("Failed to set up claims for administrator user {UserName}. Errors: {Errors}", admin.UserName, string.Join(", ", claimSetupResult.Errors.Select(e => e.Description)));
+                return true;
             }
 
-            return newUser;
+            logger.LogInformation("Changing the user name of administrator {Email} from {OldUserName} to the email.", user.Email, user.UserName);
+            var result = userManager.SetUserNameAsync(user, user.Email).GetAwaiter().GetResult();
+
+            if (!result.Succeeded)
+            {
+                logger.LogCritical("Failed to change the user name of administrator {Email}. Errors: {Errors}", user.Email, string.Join(", ", result.Errors.Select(e => e.Description)));
+            }
+
+            return result.Succeeded;
         }
 
         private static void EnsureUserInRole(UserManager<ApplicationUser> userManager, ApplicationUser user, string roleName, ILogger logger)
