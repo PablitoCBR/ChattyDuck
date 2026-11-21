@@ -25,7 +25,7 @@
 
                             <div class="form-group">
                                 <label asp-for="Input.Username"></label>
-                                <input class="form-control" placeholder="Username" asp-for="Input.Username" autofocus>
+                                <input type="email" class="form-control" placeholder="Email" asp-for="Input.Username" autocomplete="username" autofocus>
                             </div>
                             <div class="form-group">
                                 <label asp-for="Input.Password"></label>
@@ -47,6 +47,12 @@
                             <button class="btn btn-primary" name="Input.Button" value="login">Login</button>
                             <button class="btn btn-secondary" name="Input.Button" value="cancel">Cancel</button>
                         </form>
+
+                        @* Keeps the returnUrl, so the authorization request survives the detour through registration (ADR 0006). *@
+                        <p class="mt-3 mb-0">
+                            New to ChattyDuck?
+                            <a asp-page="/Account/Register/Index" asp-route-returnUrl="@Model.Input.ReturnUrl">Create an account</a>
+                        </p>
                     </div>
                 </div>
             </div>

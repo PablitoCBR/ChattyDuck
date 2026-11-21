@@ -133,12 +133,16 @@ internal static class HostingExtensions
 
                 // Interaction pages, in lowercase so they match Envoy's routes (ADR 0006, Decision 8). These are the
                 // paths the Razor pages are served on; Duende's defaults use other casing or, for errors, a path that
-                // does not exist in this project (/home/error). CreateAccountUrl is set together with the
-                // registration page, because setting it advertises prompt=create in discovery.
+                // does not exist in this project (/home/error).
                 options.UserInteraction.LoginUrl = "/account/login";
                 options.UserInteraction.LogoutUrl = "/account/logout";
                 options.UserInteraction.ConsentUrl = "/consent";
                 options.UserInteraction.ErrorUrl = "/error";
+
+                // The registration page. Setting it makes IdentityServer advertise "create" in prompt_values_supported
+                // and send /connect/authorize?prompt=create (OpenID Connect "Initiating User Registration") straight
+                // to registration, with the authorization request in returnUrl, as it does for login (ADR 0006).
+                options.UserInteraction.CreateAccountUrl = "/account/register";
 
                 // TODO: Read the Duende license key from configuration (review point 14), e.g.
                 // options.LicenseKey = builder.Configuration["Duende:LicenseKey"]. Automatic key management is a
