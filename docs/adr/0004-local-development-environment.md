@@ -1,6 +1,6 @@
 # 0004. Local development environment: Aspire as the single source of every target
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-11-16
 - **Refines:** [0002](0002-environment-portable-deployment.md) (keeps every target, and decides how they are produced and in what order)
 - **Related:** [0005](0005-envoy-as-edge-proxy-and-api-gateway.md) (Envoy as the edge proxy and API gateway)

@@ -1,6 +1,6 @@
 # 0005. Envoy as the edge proxy and API gateway
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-11-16
 - **Supersedes:** part 2 (topology) of [0003](0003-web-client-authentication-via-bff.md), and the BFF proxy paths in its part 1. The BFF pattern and the Node.js choice from 0003 stay.
 - **Related:** [0004](0004-local-development-environment.md) (Envoy runs in every target, with shared routes and per-target clusters)
