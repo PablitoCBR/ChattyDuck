@@ -242,10 +242,10 @@ Until the BFF exists, the pages work with any authorization code client (for exa
 
 ### Follow-up work
 
-- [ ] Implementation plan for this ADR (registration page, `CreateAccountUrl` and `prompt=create`, login page link, shared user creation, configuration, tests).
-- [ ] Integration tests with `WebApplicationFactory`: register inside an authorization request and receive a code without a second login; `prompt=create` lands on the registration page; duplicate email rejected while a duplicate first and last name is accepted; login by email; `name` is "First Last", `preferred_username` is the email, and the access token carries `name` but not the email; weak password; invalid `returnUrl` is dropped; posted role field is ignored; registered user has no `Administrator` role.
+- [x] Implementation plan for this ADR (registration page, `CreateAccountUrl` and `prompt=create`, login page link, shared user creation, configuration, tests).
+- [x] Integration tests with `WebApplicationFactory` (`tests/ChattyDuck.Core.SSO.Tests`): register inside an authorization request and receive a code without a second login; `prompt=create` lands on the registration page; duplicate email rejected while a duplicate first and last name is accepted; login by email; `name` is "First Last", `preferred_username` is the email, and the access token carries `name` but not the email; weak password; invalid `returnUrl` is dropped; posted role field is ignored; registered user has no `Administrator` role.
 - [ ] `deploy/shared/envoy/lds.yaml`: deny-by-default `jwt_authn` rules, the anonymous list, and rate limits on the registration and login endpoints.
-- [ ] Add a note to ADR 0005's route table pointing to this ADR.
+- [x] Add a note to ADR 0005's route table pointing to this ADR.
 - [ ] BFF: `/bff/register`, and the anonymous-endpoint protections in Decision 2 (when the BFF is built, ADR 0003).
 - [ ] Web client: move client-side routes under `/app/*`.
 - [ ] Email confirmation (then `RequireConfirmedEmail`, neutral "already registered" message, new registration exit), in a new ADR.

@@ -44,9 +44,10 @@ How each folder maps to the architecture layers in the system overview diagram:
 | `src/edge/ChattyDuck.Edge.Notifier` | Edge | Notifier: pushes notifications to clients | Skeleton |
 | *(edge proxy + API gateway, config under `deploy/shared/envoy`)* | Edge | Envoy: single public entry point and API gateway; TLS, path routing, WebSocket, rate limits, JWT validation and per-route scope checks; no login flows or sessions (ADR 0003, 0005) | Planned |
 | *(BFF)* | Edge | Node.js (TypeScript) BFF for the web client: OIDC client, cookie sessions, CSRF; forwards `/bff/api` and `/bff/hubs` to Envoy's internal listener with bearer tokens (ADR 0003, 0005) | Planned |
-| `src/core/ChattyDuck.Core.SSO` | Core | Identity provider: Duende IdentityServer + ASP.NET Identity on PostgreSQL (EF Core migrations under `Data/Migrations`) | Started |
+| `src/core/ChattyDuck.Core.SSO` | Core | Identity provider: Duende IdentityServer + ASP.NET Identity on PostgreSQL (EF Core migrations under `Data/Migrations`); self-registration and email login (ADR 0006) | Started |
 | *(Historical API)* | Core | Reads chat history from Storage and owns its Redis cache; reached through Envoy at `/api/history` (ADR 0005) | Planned |
 | *(Hot Storage)* | Core | Consumes messages from RabbitMQ and persists them to Storage | Planned |
+| `tests/ChattyDuck.Core.SSO.Tests` | Tests | SSO integration tests: `WebApplicationFactory` against a PostgreSQL container (Testcontainers); needs Docker | Started |
 | `tools/ChattyDuck.Tools.ConsoleClient` | Tooling | Console client for manual testing of the Edge services | Started |
 | `deploy/local` | Deployment | Hand-written docker-compose (`compose.yaml`); replaced by Aspire-generated compose once it reaches parity (ADR 0004) | Started |
 | `deploy/aspire/ChattyDuck.AppHost` | Deployment | Aspire AppHost: default inner loop and single source that generates compose and Helm output into `deploy/generated/` (ADR 0004). Models PostgreSQL, the SSO and the web client so far | Started |
@@ -54,6 +55,7 @@ How each folder maps to the architecture layers in the system overview diagram:
 
 Notes:
 - `.NET` projects use the naming pattern `ChattyDuck.<Layer>.<Component>` and sit under `src/<layer>/`. Keep to that pattern for new services and add each one to `ChattyDuck.slnx` under the matching solution folder.
+- Test projects are named after the project they test with a `.Tests` suffix, sit under `tests/`, and go in the `/Tests/` solution folder.
 - Aspire resources (and so compose services and Kubernetes Services) are named `chattyduck-<layer>-<service>`, for example `chattyduck-core-sso` or `chattyduck-storage-postgres`: the project name in lowercase with hyphens, because Aspire and DNS reject dots. Infrastructure follows it too, with its layer from the system overview diagram (ADR 0004).
 - When a planned component gets a folder, update this table in the same change.
 
@@ -62,7 +64,8 @@ Notes:
 - `Directory.Build.props`: nullable, implicit usings, `AnalysisMode=All`, and analyzers (Meziantou, Sonar, Roslynator, xunit). Warnings are not errors yet; this will be tightened once the project leaves the early stage.
 - `Directory.Packages.props`: central package management. Add package versions here, never in individual `.csproj` files.
 - `.editorconfig`: coding style. Keep new code clean of analyzer warnings where practical.
-- `.github/workflows/`: CI (backend PR build).
+- `global.json`: opts `dotnet test` in to Microsoft.Testing.Platform, which xunit v3 uses. It does not pin the SDK.
+- `.github/workflows/`: CI (backend PR build and tests).
 - Target framework: `net10.0`.
 
 ## Deployability

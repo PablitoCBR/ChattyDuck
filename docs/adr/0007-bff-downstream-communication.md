@@ -144,7 +144,7 @@ The names are added to `docs/configuration.md` when it is written (ADR 0004 foll
 
 ### Follow-up work
 
-- [ ] SSO: read `Sso__IssuerUri` into `IdentityServerOptions.IssuerUri`; fail at startup if missing outside Development.
+- [x] SSO: read `Sso__IssuerUri` into `IdentityServerOptions.IssuerUri`; fail at startup if missing outside Development.
 - [ ] Envoy: take the `jwt_authn` issuer from the same value (ADR 0005 follow-up).
 - [ ] BFF (when built): `openid-client` configuration from explicit metadata, startup discovery check, request rewriting as in Decision 4.
 - [ ] Integration test: the cookie and `X-CSRF` headers do not reach Envoy's internal listener; a `401` from Envoy becomes `401` from the BFF.

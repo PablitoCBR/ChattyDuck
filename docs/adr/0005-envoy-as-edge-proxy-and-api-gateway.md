@@ -3,6 +3,7 @@
 - **Status:** Accepted
 - **Date:** 2026-11-16
 - **Supersedes:** part 2 (topology) of [0003](0003-web-client-authentication-via-bff.md), and the BFF proxy paths in its part 1. The BFF pattern and the Node.js choice from 0003 stay.
+- **Refined by:** [0006](0006-user-registration-and-login-flow.md) (token checks are deny-by-default with an explicit anonymous list, and the SPA has no catch-all route)
 - **Related:** [0004](0004-local-development-environment.md) (Envoy runs in every target, with shared routes and per-target clusters)
 
 ## Context
@@ -43,6 +44,8 @@ There is no separate REST proxy / API gateway service. Envoy is the single entry
 ### 2. Routes on one public origin
 
 The public listener (`https://localhost:8443` locally, ADR 0004) routes by path:
+
+> **Refined by [ADR 0006](0006-user-registration-and-login-flow.md), Decision 1.** Envoy requires a valid JWT on every path except an explicit anonymous list, and returns 401 otherwise, including on paths with no route. The SPA is served from `/` (exact), `/assets/*`, `/favicon.ico` and `/app/*` instead of a catch-all. The table below still describes which upstream serves each path.
 
 | Path | Upstream | Token check in Envoy |
 |---|---|---|
