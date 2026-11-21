@@ -30,6 +30,12 @@ var sso = builder.AddDotnetProject("chattyduck-core-sso", $"{RepoRoot}/src/core/
         contextPath: RepoRoot,
         dockerfilePath: "src/core/ChattyDuck.Core.SSO/Dockerfile"));
 
+// The public issuer (ADR 0007). Until Envoy exists the browser reaches the SSO on its own HTTPS endpoint, so that
+// endpoint is the issuer. Set after the declaration because it refers to the SSO's own endpoint.
+// TODO: When Envoy lands, set this to Envoy's public origin (https://localhost:8443) in every mode. In publish mode this
+// endpoint reference resolves to the container's internal address, which is not a usable public issuer.
+sso.WithEnvironment("Sso__IssuerUri", sso.GetEndpoint("https"));
+
 // TODO: .WithHttpHealthCheck("/health/ready") once the SSO has health endpoints (ADR 0002, 0004).
 // TODO: Move the SSO behind Envoy on fixed HTTP port 5101 (ADR 0003, 0005).
 

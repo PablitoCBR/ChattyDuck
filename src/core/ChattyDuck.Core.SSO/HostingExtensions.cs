@@ -64,6 +64,13 @@ internal static class HostingExtensions
     {
         builder.Services.AddRazorPages();
 
+        // Envoy matches route prefixes case-sensitively (ADR 0005, 0006), while ASP.NET Core generates page URLs in
+        // the casing of the folders (/Account/Login). Lowercase URLs make every generated link and redirect fall under
+        // Envoy's /account/* rule; incoming requests are still matched case-insensitively by ASP.NET Core.
+        builder.Services.Configure<RouteOptions>(options => options.LowercaseUrls = true);
+
+        var issuerUri = GetIssuerUri(builder);
+
         // One database holds ASP.NET Identity, the IdentityServer configuration and operational stores, and the Data
         // Protection keys. Its connection string is read from the logical key ConnectionStrings:Identity, which every
         // deployment target supplies (ADR 0004: services own their configuration keys). Failing here gives a clear
@@ -78,6 +85,16 @@ internal static class HostingExtensions
         builder.Services.AddIdentity<ApplicationUser, IdentityRole>()
             .AddEntityFrameworkStores<ApplicationDbContext>()
             .AddDefaultTokenProviders();
+
+        // ASP.NET Identity's application cookie has its own redirect paths, used when an SSO page that needs a
+        // signed-in user (for example /grants) is opened directly. They default to /Account/..., which would miss
+        // Envoy's case-sensitive /account/* rule, so they are set to the same lowercase paths as UserInteraction below.
+        builder.Services.ConfigureApplicationCookie(options =>
+        {
+            options.LoginPath = "/account/login";
+            options.LogoutPath = "/account/logout";
+            options.AccessDeniedPath = "/account/accessdenied";
+        });
 
         // ASP.NET Core Data Protection encrypts IdentityServer's automatically managed signing keys, the login cookie
         // and anti-forgery tokens. By default its key ring lives on the local file system, which is lost whenever a
@@ -98,6 +115,21 @@ internal static class HostingExtensions
                 options.Events.RaiseInformationEvents = true;
                 options.Events.RaiseFailureEvents = true;
                 options.Events.RaiseSuccessEvents = true;
+
+                // A fixed public issuer, independent of the address a request arrived on (ADR 0007). Null in
+                // Development when not configured, which keeps IdentityServer's default of using the request URL.
+                // IssuerUri is a string in IdentityServer; the trailing slash is removed so that "iss" matches what
+                // clients and Envoy are configured with exactly.
+                options.IssuerUri = issuerUri?.AbsoluteUri.TrimEnd('/');
+
+                // Interaction pages, in lowercase so they match Envoy's routes (ADR 0006, Decision 8). These are the
+                // paths the Razor pages are served on; Duende's defaults use other casing or, for errors, a path that
+                // does not exist in this project (/home/error). CreateAccountUrl is set together with the
+                // registration page, because setting it advertises prompt=create in discovery.
+                options.UserInteraction.LoginUrl = "/account/login";
+                options.UserInteraction.LogoutUrl = "/account/logout";
+                options.UserInteraction.ConsentUrl = "/consent";
+                options.UserInteraction.ErrorUrl = "/error";
 
                 // TODO: Read the Duende license key from configuration (review point 14), e.g.
                 // options.LicenseKey = builder.Configuration["Duende:LicenseKey"]. Automatic key management is a
@@ -161,6 +193,34 @@ internal static class HostingExtensions
         ConfigureForwardedHeaders(builder);
 
         return builder.Build();
+    }
+
+    /// <summary>
+    /// Reads <see cref="SsoSettings.IssuerUri"/>. Outside Development a missing or relative value stops startup,
+    /// because a wrong issuer makes every token check in clients, Envoy and services fail.
+    /// </summary>
+    private static Uri? GetIssuerUri(WebApplicationBuilder builder)
+    {
+        var settings = builder.Configuration.GetSection(SsoSettings.SectionName).Get<SsoSettings>() ?? new SsoSettings();
+
+        if (settings.IssuerUri is { IsAbsoluteUri: true } issuerUri)
+        {
+            return issuerUri;
+        }
+
+        if (settings.IssuerUri is not null)
+        {
+            throw new InvalidOperationException(
+                $"{SsoSettings.SectionName}:{nameof(SsoSettings.IssuerUri)} must be an absolute URL, for example https://localhost:8443.");
+        }
+
+        if (builder.Environment.IsDevelopment())
+        {
+            return null;
+        }
+
+        throw new InvalidOperationException(
+            $"The public issuer is not configured. Set {SsoSettings.SectionName}__{nameof(SsoSettings.IssuerUri)} (ADR 0007).");
     }
 
     private static ForwardedHeadersSettings GetForwardedHeadersSettings(IConfiguration configuration) =>
