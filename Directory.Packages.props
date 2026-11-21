@@ -30,10 +30,15 @@
     <PackageVersion Include="Aspire.Hosting.JavaScript" Version="17.0.0" />
     <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="17.0.0" />
 
+    <!-- Tests -->
+    <PackageVersion Include="xunit.v3" Version="4.0.3" />
+    <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.15" />
+    <PackageVersion Include="Testcontainers.PostgreSql" Version="4.17.0" />
+
     <!-- BUILD TOOLS -->
      <PackageVersion Include="Meziantou.Analyzer" Version="3.0.325"/>
      <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.35.0.4138"/>
      <PackageVersion Include="Roslynator.Analyzers" Version="5.0.1"/>
-     <PackageVersion Include="xunit.analyzers" Version="2.2.0"/>
+     <PackageVersion Include="xunit.analyzers" Version="2.3.0"/>
   </ItemGroup>
 </Project>

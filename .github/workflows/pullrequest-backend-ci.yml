@@ -30,3 +30,8 @@ jobs:
 
     - name: Build
       run: dotnet build --no-restore --configuration Release
+
+    # Integration tests host the SSO in memory against a PostgreSQL container (Testcontainers), so they need Docker,
+    # which the ubuntu-latest runner provides. global.json opts dotnet test in to Microsoft.Testing.Platform.
+    - name: Test
+      run: dotnet test --no-build --configuration Release

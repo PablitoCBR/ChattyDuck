@@ -55,3 +55,7 @@ static string Summary(LicenseUsageSummary usage)
 
     return sb.ToString();
 }
+
+// Makes the compiler-generated Program class public, so the integration tests can host the SSO in memory with
+// WebApplicationFactory<Program> (tests/ChattyDuck.Core.SSO.Tests).
+public partial class Program;
