@@ -28,6 +28,7 @@ Put new architecture diagrams, component descriptions and detailed design in `/d
 
 - ADRs live in [`docs/adr/`](../docs/adr/), are numbered `NNNN-kebab-case-title.md`, and follow [`docs/adr/0000-template.md`](../docs/adr/0000-template.md).
 - Write a new ADR whenever a change introduces or replaces a service, a layer boundary, a protocol, a storage engine, a hosting or deployment target, or a cross-cutting library choice (auth, messaging, observability).
+- ADRs describe the architecture and design considerations, not a snapshot of the code. They must stay true after the decision is implemented, so don't describe the current state of the code (for example "JWT validation is commented out in `Program.cs`" or "`Message.cs` has a `UserId` field"). Refer to services, layers, protocols, contracts and configuration keys instead of source files, classes or lines. Implementation steps belong in the ADR's follow-up list, phrased as what must be true, not as edits to specific files.
 - An accepted ADR is not edited to reverse it. Write a new ADR that supersedes it and set the old one's status to `Superseded by NNNN`.
 - When a code change contradicts an existing ADR, flag it to the user before going ahead.
 
@@ -47,6 +48,7 @@ How each folder maps to the architecture layers in the system overview diagram:
 | `src/core/ChattyDuck.Core.SSO` | Core | Identity provider: Duende IdentityServer + ASP.NET Identity on PostgreSQL (EF Core migrations under `Data/Migrations`); self-registration and email login (ADR 0006) | Started |
 | *(Historical API)* | Core | Reads chat history from Storage and owns its Redis cache; reached through Envoy at `/api/history` (ADR 0005) | Planned |
 | *(Hot Storage)* | Core | Consumes messages from RabbitMQ and persists them to Storage | Planned |
+| *(Media API)* | Core | `ChattyDuck.Core.Media`: stores chat attachments in BLOB Storage, owned by the user's `sub`; audience `chatty-api` (no new audience), new scopes `media:write` / `media:read`; clients upload files at `/api/media` first, then send a message that refers to them; the Media API marks them attached by consuming `MessagePosted` from the message broker, with no call from the Messenger (ADR 0008) | Planned |
 | `tests/ChattyDuck.Core.SSO.Tests` | Tests | SSO integration tests: `WebApplicationFactory` against a PostgreSQL container (Testcontainers); needs Docker | Started |
 | `tools/ChattyDuck.Tools.ConsoleClient` | Tooling | Console client for manual testing of the Edge services | Started |
 | `deploy/local` | Deployment | Hand-written docker-compose (`compose.yaml`); replaced by Aspire-generated compose once it reaches parity (ADR 0004) | Started |

@@ -21,6 +21,7 @@ graph TB
         HistoricalAPI["Historical API"]
         RabbitMQ("RabbitMQ")
         HotStorage["Hot Storage"]
+        MediaAPI["Media API"]
     end
 
     subgraph Storage["Storage"]
@@ -36,6 +37,7 @@ graph TB
     Envoy -->|web: /, /bff, /signin-oidc| BFF
     Envoy -->|/connect, /account| SSO
     Envoy -->|/api: JWT + scope| HistoricalAPI
+    Envoy -->|/api/media: JWT + media scopes| MediaAPI
     Envoy <-->|/hubs: JWT| Messenger
     Envoy -.->|JWKS| SSO
     BFF -->|bearer, internal listener| Envoy
@@ -49,6 +51,11 @@ graph TB
     RabbitMQ -.-> HotStorage
     HotStorage -->|Persist| Storage
 
+    %% ADR 0008: files are uploaded to and read from the Media API; it attaches them
+    %% by consuming MessagePosted on its own subscription. No Messenger -> Media API call.
+    RabbitMQ -.->|MessagePosted| MediaAPI
+    MediaAPI -->|Store, read| BLOB
+
     classDef clientPkg fill:green,stroke:lightgreen,color:black
     classDef edgePkg fill:#f0fdf4,stroke:#4ade80,color:black
     classDef corePkg fill:#fef2f2,stroke:#f87171,color:black
@@ -60,6 +67,6 @@ graph TB
     class Client clientPkg
     class Edge edgePkg
     class Core corePkg
-    class Envoy,BFF,Messenger,Notifier,SSO,HistoricalAPI,HotStorage service
+    class Envoy,BFF,Messenger,Notifier,SSO,HistoricalAPI,HotStorage,MediaAPI service
     class Redis,RabbitMQ infrastructure
     class PostgreSQL,MongoDB,BLOB database
