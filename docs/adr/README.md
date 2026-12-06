@@ -21,3 +21,4 @@ This folder records the significant architectural decisions for ChattyDuck: what
 | [0006](0006-user-registration-and-login-flow.md) | User self-registration and login flow in the SSO | Accepted |
 | [0007](0007-bff-downstream-communication.md) | BFF downstream communication: what the BFF calls, and how | Accepted |
 | [0008](0008-media-upload-then-attach.md) | Media attachments: upload first, then attach to a message | Accepted |
+| [0009](0009-shared-design-system-for-web-uis.md) | Shared design system for the web UIs: design tokens and CSS components | Proposed |

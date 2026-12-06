@@ -1,0 +1,474 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1834" viewBox="0 0 1280 1834" font-family="'Segoe UI', system-ui, -apple-system, Roboto, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1280" height="1834" fill="#f7fafe"/>
+<text x="48" y="64" font-size="34" font-weight="700" fill="#19242f" text-anchor="start" >Chatty Duck</text>
+<text x="260" y="64" font-size="34" font-weight="400" fill="#505e6d" text-anchor="start" >Colour palette</text>
+<text x="48" y="92" font-size="15" font-weight="400" fill="#505e6d" text-anchor="start" >Every colour comes from the logo: Duck Blue, Sky, Duck Yellow and Beak Orange, with a blue-tinted Slate for neutrals. Green and red are for status only.</text>
+<text x="48" y="144" font-size="20" font-weight="600" fill="#19242f" text-anchor="start" >1 · Colour scales</text>
+<text x="198" y="172" font-size="12" font-weight="400" fill="#19242f" text-anchor="start" ></text>
+<text x="245.0" y="170" font-size="12" font-weight="400" fill="#647383" text-anchor="middle" >50</text>
+<text x="339.0" y="170" font-size="12" font-weight="400" fill="#647383" text-anchor="middle" >100</text>
+<text x="433.0" y="170" font-size="12" font-weight="400" fill="#647383" text-anchor="middle" >200</text>
+<text x="527.0" y="170" font-size="12" font-weight="400" fill="#647383" text-anchor="middle" >300</text>
+<text x="621.0" y="170" font-size="12" font-weight="400" fill="#647383" text-anchor="middle" >400</text>
+<text x="715.0" y="170" font-size="12" font-weight="400" fill="#647383" text-anchor="middle" >500</text>
+<text x="809.0" y="170" font-size="12" font-weight="400" fill="#647383" text-anchor="middle" >600</text>
+<text x="903.0" y="170" font-size="12" font-weight="400" fill="#647383" text-anchor="middle" >700</text>
+<text x="997.0" y="170" font-size="12" font-weight="400" fill="#647383" text-anchor="middle" >800</text>
+<text x="1091.0" y="170" font-size="12" font-weight="400" fill="#647383" text-anchor="middle" >900</text>
+<text x="1185.0" y="170" font-size="12" font-weight="400" fill="#647383" text-anchor="middle" >950</text>
+<text x="48" y="208" font-size="15" font-weight="600" fill="#19242f" text-anchor="start" >Duck Blue</text>
+<text x="48" y="227" font-size="12" font-weight="400" fill="#647383" text-anchor="start" >primary</text>
+<rect x="198.0" y="180" width="94.0" height="64" rx="0" fill="#f1f7ff"/>
+<text x="245.0" y="234" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#f1f7ff</text>
+<rect x="292.0" y="180" width="94.0" height="64" rx="0" fill="#cbe2fe"/>
+<text x="339.0" y="234" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#cbe2fe</text>
+<rect x="386.0" y="180" width="94.0" height="64" rx="0" fill="#a7ccf8"/>
+<text x="433.0" y="234" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#a7ccf8</text>
+<rect x="480.0" y="180" width="94.0" height="64" rx="0" fill="#85b6f0"/>
+<text x="527.0" y="234" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#85b6f0</text>
+<rect x="574.0" y="180" width="94.0" height="64" rx="0" fill="#63a0e6"/>
+<text x="621.0" y="234" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#63a0e6</text>
+<rect x="668.0" y="180" width="94.0" height="64" rx="0" fill="#3d89dc"/>
+<text x="715.0" y="234" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#3d89dc</text>
+<rect x="762.0" y="180" width="94.0" height="64" rx="0" fill="#0072d2"/>
+<text x="809.0" y="234" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#0072d2</text>
+<circle cx="809.0" cy="198" r="9" fill="none" stroke="#ffffff" stroke-width="2"/>
+<text x="809.0" y="202" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle" >L</text>
+<rect x="856.0" y="180" width="94.0" height="64" rx="0" fill="#035dab"/>
+<text x="903.0" y="234" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#035dab</text>
+<rect x="950.0" y="180" width="94.0" height="64" rx="0" fill="#024887"/>
+<text x="997.0" y="234" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#024887</text>
+<rect x="1044.0" y="180" width="94.0" height="64" rx="0" fill="#013465"/>
+<text x="1091.0" y="234" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#013465</text>
+<rect x="1138.0" y="180" width="94.0" height="64" rx="0" fill="#012244"/>
+<text x="1185.0" y="234" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#012244</text>
+<text x="48" y="280" font-size="15" font-weight="600" fill="#19242f" text-anchor="start" >Sky</text>
+<text x="48" y="299" font-size="12" font-weight="400" fill="#647383" text-anchor="start" >other people</text>
+<rect x="198.0" y="252" width="94.0" height="64" rx="0" fill="#f0f8fe"/>
+<text x="245.0" y="306" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#f0f8fe</text>
+<rect x="292.0" y="252" width="94.0" height="64" rx="0" fill="#c8e7fc"/>
+<text x="339.0" y="306" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#c8e7fc</text>
+<rect x="386.0" y="252" width="94.0" height="64" rx="0" fill="#a3d5f6"/>
+<text x="433.0" y="306" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#a3d5f6</text>
+<rect x="480.0" y="252" width="94.0" height="64" rx="0" fill="#7cc3ef"/>
+<text x="527.0" y="306" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#7cc3ef</text>
+<rect x="574.0" y="252" width="94.0" height="64" rx="0" fill="#50b0e8"/>
+<text x="621.0" y="306" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#50b0e8</text>
+<circle cx="621.0" cy="270" r="9" fill="none" stroke="#19242f" stroke-width="2"/>
+<text x="621.0" y="274" font-size="10" font-weight="700" fill="#19242f" text-anchor="middle" >L</text>
+<rect x="668.0" y="252" width="94.0" height="64" rx="0" fill="#3f97c9"/>
+<text x="715.0" y="306" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#3f97c9</text>
+<rect x="762.0" y="252" width="94.0" height="64" rx="0" fill="#2e7eab"/>
+<text x="809.0" y="306" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#2e7eab</text>
+<rect x="856.0" y="252" width="94.0" height="64" rx="0" fill="#1d668e"/>
+<text x="903.0" y="306" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#1d668e</text>
+<rect x="950.0" y="252" width="94.0" height="64" rx="0" fill="#0a4f72"/>
+<text x="997.0" y="306" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#0a4f72</text>
+<rect x="1044.0" y="252" width="94.0" height="64" rx="0" fill="#013a55"/>
+<text x="1091.0" y="306" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#013a55</text>
+<rect x="1138.0" y="252" width="94.0" height="64" rx="0" fill="#002538"/>
+<text x="1185.0" y="306" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#002538</text>
+<text x="48" y="352" font-size="15" font-weight="600" fill="#19242f" text-anchor="start" >Duck Yellow</text>
+<text x="48" y="371" font-size="12" font-weight="400" fill="#647383" text-anchor="start" >accent</text>
+<rect x="198.0" y="324" width="94.0" height="64" rx="0" fill="#fef6e4"/>
+<text x="245.0" y="378" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#fef6e4</text>
+<rect x="292.0" y="324" width="94.0" height="64" rx="0" fill="#fde5b0"/>
+<text x="339.0" y="378" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#fde5b0</text>
+<rect x="386.0" y="324" width="94.0" height="64" rx="0" fill="#fad376"/>
+<text x="433.0" y="378" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#fad376</text>
+<rect x="480.0" y="324" width="94.0" height="64" rx="0" fill="#f8c010"/>
+<text x="527.0" y="378" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#f8c010</text>
+<circle cx="527.0" cy="342" r="9" fill="none" stroke="#19242f" stroke-width="2"/>
+<text x="527.0" y="346" font-size="10" font-weight="700" fill="#19242f" text-anchor="middle" >L</text>
+<rect x="574.0" y="324" width="94.0" height="64" rx="0" fill="#dda404"/>
+<text x="621.0" y="378" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#dda404</text>
+<rect x="668.0" y="324" width="94.0" height="64" rx="0" fill="#c18908"/>
+<text x="715.0" y="378" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#c18908</text>
+<rect x="762.0" y="324" width="94.0" height="64" rx="0" fill="#a56f03"/>
+<text x="809.0" y="378" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#a56f03</text>
+<rect x="856.0" y="324" width="94.0" height="64" rx="0" fill="#895701"/>
+<text x="903.0" y="378" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#895701</text>
+<rect x="950.0" y="324" width="94.0" height="64" rx="0" fill="#6c4102"/>
+<text x="997.0" y="378" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#6c4102</text>
+<rect x="1044.0" y="324" width="94.0" height="64" rx="0" fill="#502d02"/>
+<text x="1091.0" y="378" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#502d02</text>
+<rect x="1138.0" y="324" width="94.0" height="64" rx="0" fill="#351a01"/>
+<text x="1185.0" y="378" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#351a01</text>
+<text x="48" y="424" font-size="15" font-weight="600" fill="#19242f" text-anchor="start" >Beak Orange</text>
+<text x="48" y="443" font-size="12" font-weight="400" fill="#647383" text-anchor="start" >attention</text>
+<rect x="198.0" y="396" width="94.0" height="64" rx="0" fill="#fef5ef"/>
+<text x="245.0" y="450" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#fef5ef</text>
+<rect x="292.0" y="396" width="94.0" height="64" rx="0" fill="#fedfcc"/>
+<text x="339.0" y="450" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#fedfcc</text>
+<rect x="386.0" y="396" width="94.0" height="64" rx="0" fill="#ffc8a5"/>
+<text x="433.0" y="450" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#ffc8a5</text>
+<rect x="480.0" y="396" width="94.0" height="64" rx="0" fill="#feb17e"/>
+<text x="527.0" y="450" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#feb17e</text>
+<rect x="574.0" y="396" width="94.0" height="64" rx="0" fill="#fd9950"/>
+<text x="621.0" y="450" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#fd9950</text>
+<rect x="668.0" y="396" width="94.0" height="64" rx="0" fill="#f88008"/>
+<text x="715.0" y="450" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#f88008</text>
+<circle cx="715.0" cy="414" r="9" fill="none" stroke="#19242f" stroke-width="2"/>
+<text x="715.0" y="418" font-size="10" font-weight="700" fill="#19242f" text-anchor="middle" >L</text>
+<rect x="762.0" y="396" width="94.0" height="64" rx="0" fill="#d26500"/>
+<text x="809.0" y="450" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#d26500</text>
+<rect x="856.0" y="396" width="94.0" height="64" rx="0" fill="#ac4d03"/>
+<text x="903.0" y="450" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#ac4d03</text>
+<rect x="950.0" y="396" width="94.0" height="64" rx="0" fill="#863602"/>
+<text x="997.0" y="450" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#863602</text>
+<rect x="1044.0" y="396" width="94.0" height="64" rx="0" fill="#622202"/>
+<text x="1091.0" y="450" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#622202</text>
+<rect x="1138.0" y="396" width="94.0" height="64" rx="0" fill="#3f1000"/>
+<text x="1185.0" y="450" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#3f1000</text>
+<text x="48" y="496" font-size="15" font-weight="600" fill="#19242f" text-anchor="start" >Slate</text>
+<text x="48" y="515" font-size="12" font-weight="400" fill="#647383" text-anchor="start" >neutrals</text>
+<rect x="198.0" y="468" width="94.0" height="64" rx="0" fill="#f7fafe"/>
+<text x="245.0" y="522" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#f7fafe</text>
+<rect x="292.0" y="468" width="94.0" height="64" rx="0" fill="#d6dee8"/>
+<text x="339.0" y="522" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#d6dee8</text>
+<rect x="386.0" y="468" width="94.0" height="64" rx="0" fill="#b8c2ce"/>
+<text x="433.0" y="522" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#b8c2ce</text>
+<rect x="480.0" y="468" width="94.0" height="64" rx="0" fill="#9ba7b4"/>
+<text x="527.0" y="522" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#9ba7b4</text>
+<rect x="574.0" y="468" width="94.0" height="64" rx="0" fill="#7f8d9b"/>
+<text x="621.0" y="522" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#7f8d9b</text>
+<rect x="668.0" y="468" width="94.0" height="64" rx="0" fill="#647383"/>
+<text x="715.0" y="522" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#647383</text>
+<rect x="762.0" y="468" width="94.0" height="64" rx="0" fill="#505e6d"/>
+<text x="809.0" y="522" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#505e6d</text>
+<rect x="856.0" y="468" width="94.0" height="64" rx="0" fill="#3d4957"/>
+<text x="903.0" y="522" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#3d4957</text>
+<rect x="950.0" y="468" width="94.0" height="64" rx="0" fill="#2a3642"/>
+<text x="997.0" y="522" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#2a3642</text>
+<rect x="1044.0" y="468" width="94.0" height="64" rx="0" fill="#19242f"/>
+<text x="1091.0" y="522" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#19242f</text>
+<rect x="1138.0" y="468" width="94.0" height="64" rx="0" fill="#09121c"/>
+<text x="1185.0" y="522" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#09121c</text>
+<text x="48" y="568" font-size="15" font-weight="600" fill="#19242f" text-anchor="start" >Green</text>
+<text x="48" y="587" font-size="12" font-weight="400" fill="#647383" text-anchor="start" >success</text>
+<rect x="198.0" y="540" width="94.0" height="64" rx="0" fill="#eefbf0"/>
+<text x="245.0" y="594" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#eefbf0</text>
+<rect x="292.0" y="540" width="94.0" height="64" rx="0" fill="#cee8d4"/>
+<text x="339.0" y="594" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#cee8d4</text>
+<rect x="386.0" y="540" width="94.0" height="64" rx="0" fill="#afd4b8"/>
+<text x="433.0" y="594" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#afd4b8</text>
+<rect x="480.0" y="540" width="94.0" height="64" rx="0" fill="#90c19c"/>
+<text x="527.0" y="594" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#90c19c</text>
+<rect x="574.0" y="540" width="94.0" height="64" rx="0" fill="#70af81"/>
+<text x="621.0" y="594" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#70af81</text>
+<rect x="668.0" y="540" width="94.0" height="64" rx="0" fill="#4f9c66"/>
+<text x="715.0" y="594" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#4f9c66</text>
+<rect x="762.0" y="540" width="94.0" height="64" rx="0" fill="#26894c"/>
+<text x="809.0" y="594" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#26894c</text>
+<rect x="856.0" y="540" width="94.0" height="64" rx="0" fill="#19703c"/>
+<text x="903.0" y="594" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#19703c</text>
+<rect x="950.0" y="540" width="94.0" height="64" rx="0" fill="#0b582c"/>
+<text x="997.0" y="594" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#0b582c</text>
+<rect x="1044.0" y="540" width="94.0" height="64" rx="0" fill="#00411d"/>
+<text x="1091.0" y="594" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#00411d</text>
+<rect x="1138.0" y="540" width="94.0" height="64" rx="0" fill="#002a11"/>
+<text x="1185.0" y="594" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#002a11</text>
+<text x="48" y="640" font-size="15" font-weight="600" fill="#19242f" text-anchor="start" >Red</text>
+<text x="48" y="659" font-size="12" font-weight="400" fill="#647383" text-anchor="start" >danger</text>
+<rect x="198.0" y="612" width="94.0" height="64" rx="0" fill="#fef4f3"/>
+<text x="245.0" y="666" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#fef4f3</text>
+<rect x="292.0" y="612" width="94.0" height="64" rx="0" fill="#fed5cf"/>
+<text x="339.0" y="666" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#fed5cf</text>
+<rect x="386.0" y="612" width="94.0" height="64" rx="0" fill="#fbb5ad"/>
+<text x="433.0" y="666" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#fbb5ad</text>
+<rect x="480.0" y="612" width="94.0" height="64" rx="0" fill="#f1988e"/>
+<text x="527.0" y="666" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#f1988e</text>
+<rect x="574.0" y="612" width="94.0" height="64" rx="0" fill="#e67a6f"/>
+<text x="621.0" y="666" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#e67a6f</text>
+<rect x="668.0" y="612" width="94.0" height="64" rx="0" fill="#da5a50"/>
+<text x="715.0" y="666" font-size="11" font-weight="400" fill="#19242f" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#da5a50</text>
+<rect x="762.0" y="612" width="94.0" height="64" rx="0" fill="#cc3430"/>
+<text x="809.0" y="666" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#cc3430</text>
+<rect x="856.0" y="612" width="94.0" height="64" rx="0" fill="#a92523"/>
+<text x="903.0" y="666" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#a92523</text>
+<rect x="950.0" y="612" width="94.0" height="64" rx="0" fill="#871717"/>
+<text x="997.0" y="666" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#871717</text>
+<rect x="1044.0" y="612" width="94.0" height="64" rx="0" fill="#66080a"/>
+<text x="1091.0" y="666" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#66080a</text>
+<rect x="1138.0" y="612" width="94.0" height="64" rx="0" fill="#460103"/>
+<text x="1185.0" y="666" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" font-family="Consolas, ui-monospace, monospace">#460103</text>
+<circle cx="207" cy="690" r="7" fill="none" stroke="#19242f" stroke-width="1.5"/>
+<text x="220" y="694" font-size="12" font-weight="400" fill="#505e6d" text-anchor="start" >L = the exact colour sampled from the logo</text>
+<text x="48" y="738" font-size="20" font-weight="600" fill="#19242f" text-anchor="start" >2 · Roles (semantic colours)</text>
+<text x="378" y="738" font-size="13" font-weight="400" fill="#647383" text-anchor="start" >Screens use roles, never raw scale steps. Each role has a Light and a Dark value.</text>
+<rect x="48.0" y="756" width="580.0" height="722" rx="12" fill="#ffffff" stroke="#d6dee8" stroke-width="1"/>
+<text x="68.0" y="786" font-size="16" font-weight="700" fill="#19242f" text-anchor="start" >Light</text>
+<text x="68.0" y="816" font-size="10" font-weight="600" fill="#505e6d" text-anchor="start" letter-spacing="1">SURFACES</text>
+<rect x="68.0" y="822" width="24" height="24" rx="6" fill="#f7fafe" stroke="#7f8d9b" stroke-width="1"/>
+<text x="98.0" y="833" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >bg</text>
+<text x="98.0" y="846" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-50</text>
+<rect x="203.0" y="822" width="24" height="24" rx="6" fill="#ffffff" stroke="#7f8d9b" stroke-width="1"/>
+<text x="233.0" y="833" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >surface</text>
+<text x="233.0" y="846" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">white</text>
+<rect x="338.0" y="822" width="24" height="24" rx="6" fill="#ffffff" stroke="#7f8d9b" stroke-width="1"/>
+<text x="368.0" y="833" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >surface-raised</text>
+<text x="368.0" y="846" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">white</text>
+<rect x="473.0" y="822" width="24" height="24" rx="6" fill="#f7fafe" stroke="#7f8d9b" stroke-width="1"/>
+<text x="503.0" y="833" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >surface-sunken</text>
+<text x="503.0" y="846" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-50</text>
+<rect x="68.0" y="866" width="24" height="24" rx="6" fill="#f1f7ff" stroke="#7f8d9b" stroke-width="1"/>
+<text x="98.0" y="877" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >surface-hover</text>
+<text x="98.0" y="890" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">blue-50</text>
+<text x="68.0" y="928" font-size="10" font-weight="600" fill="#505e6d" text-anchor="start" letter-spacing="1">LINES &amp; TEXT</text>
+<rect x="68.0" y="934" width="24" height="24" rx="6" fill="#d6dee8" stroke="#7f8d9b" stroke-width="1"/>
+<text x="98.0" y="945" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >border</text>
+<text x="98.0" y="958" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-100</text>
+<rect x="203.0" y="934" width="24" height="24" rx="6" fill="#7f8d9b" stroke="#7f8d9b" stroke-width="1"/>
+<text x="233.0" y="945" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >border-strong</text>
+<text x="233.0" y="958" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-400</text>
+<rect x="338.0" y="934" width="24" height="24" rx="6" fill="#19242f" stroke="#7f8d9b" stroke-width="1"/>
+<text x="368.0" y="945" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >text</text>
+<text x="368.0" y="958" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-900</text>
+<rect x="473.0" y="934" width="24" height="24" rx="6" fill="#505e6d" stroke="#7f8d9b" stroke-width="1"/>
+<text x="503.0" y="945" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >text-muted</text>
+<text x="503.0" y="958" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-600</text>
+<rect x="68.0" y="978" width="24" height="24" rx="6" fill="#0072d2" stroke="#7f8d9b" stroke-width="1"/>
+<text x="98.0" y="989" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >link</text>
+<text x="98.0" y="1002" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">blue-600</text>
+<text x="68.0" y="1040" font-size="10" font-weight="600" fill="#505e6d" text-anchor="start" letter-spacing="1">BRAND</text>
+<rect x="68.0" y="1046" width="24" height="24" rx="6" fill="#0072d2" stroke="#7f8d9b" stroke-width="1"/>
+<text x="98.0" y="1057" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >primary</text>
+<text x="98.0" y="1070" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">blue-600</text>
+<rect x="203.0" y="1046" width="24" height="24" rx="6" fill="#035dab" stroke="#7f8d9b" stroke-width="1"/>
+<text x="233.0" y="1057" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >primary-hover</text>
+<text x="233.0" y="1070" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">blue-700</text>
+<rect x="338.0" y="1046" width="24" height="24" rx="6" fill="#f1f7ff" stroke="#7f8d9b" stroke-width="1"/>
+<text x="368.0" y="1057" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >primary-subtle</text>
+<text x="368.0" y="1070" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">blue-50</text>
+<rect x="473.0" y="1046" width="24" height="24" rx="6" fill="#ffffff" stroke="#7f8d9b" stroke-width="1"/>
+<text x="503.0" y="1057" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >on-primary</text>
+<text x="503.0" y="1070" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">white</text>
+<rect x="68.0" y="1090" width="24" height="24" rx="6" fill="#3d89dc" stroke="#7f8d9b" stroke-width="1"/>
+<text x="98.0" y="1101" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >focus-ring</text>
+<text x="98.0" y="1114" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">blue-500</text>
+<text x="68.0" y="1152" font-size="10" font-weight="600" fill="#505e6d" text-anchor="start" letter-spacing="1">ACCENT &amp; ATTENTION</text>
+<rect x="68.0" y="1158" width="24" height="24" rx="6" fill="#f8c010" stroke="#7f8d9b" stroke-width="1"/>
+<text x="98.0" y="1169" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >accent</text>
+<text x="98.0" y="1182" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">yolk-300</text>
+<rect x="203.0" y="1158" width="24" height="24" rx="6" fill="#09121c" stroke="#7f8d9b" stroke-width="1"/>
+<text x="233.0" y="1169" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >on-accent</text>
+<text x="233.0" y="1182" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-950</text>
+<rect x="338.0" y="1158" width="24" height="24" rx="6" fill="#fef6e4" stroke="#7f8d9b" stroke-width="1"/>
+<text x="368.0" y="1169" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >accent-subtle</text>
+<text x="368.0" y="1182" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">yolk-50</text>
+<rect x="473.0" y="1158" width="24" height="24" rx="6" fill="#f88008" stroke="#7f8d9b" stroke-width="1"/>
+<text x="503.0" y="1169" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >attention</text>
+<text x="503.0" y="1182" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">beak-500</text>
+<rect x="68.0" y="1202" width="24" height="24" rx="6" fill="#09121c" stroke="#7f8d9b" stroke-width="1"/>
+<text x="98.0" y="1213" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >on-attention</text>
+<text x="98.0" y="1226" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-950</text>
+<text x="68.0" y="1264" font-size="10" font-weight="600" fill="#505e6d" text-anchor="start" letter-spacing="1">MESSAGES</text>
+<rect x="68.0" y="1270" width="24" height="24" rx="6" fill="#0072d2" stroke="#7f8d9b" stroke-width="1"/>
+<text x="98.0" y="1281" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >bubble-own</text>
+<text x="98.0" y="1294" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">blue-600</text>
+<rect x="203.0" y="1270" width="24" height="24" rx="6" fill="#ffffff" stroke="#7f8d9b" stroke-width="1"/>
+<text x="233.0" y="1281" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >on-bubble-own</text>
+<text x="233.0" y="1294" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">white</text>
+<rect x="338.0" y="1270" width="24" height="24" rx="6" fill="#c8e7fc" stroke="#7f8d9b" stroke-width="1"/>
+<text x="368.0" y="1281" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >bubble-other</text>
+<text x="368.0" y="1294" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">sky-100</text>
+<rect x="473.0" y="1270" width="24" height="24" rx="6" fill="#19242f" stroke="#7f8d9b" stroke-width="1"/>
+<text x="503.0" y="1281" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >on-bubble-other</text>
+<text x="503.0" y="1294" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-900</text>
+<text x="68.0" y="1332" font-size="10" font-weight="600" fill="#505e6d" text-anchor="start" letter-spacing="1">STATUS</text>
+<rect x="68.0" y="1338" width="24" height="24" rx="6" fill="#19703c" stroke="#7f8d9b" stroke-width="1"/>
+<text x="98.0" y="1349" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >success</text>
+<text x="98.0" y="1362" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">green-700</text>
+<rect x="203.0" y="1338" width="24" height="24" rx="6" fill="#eefbf0" stroke="#7f8d9b" stroke-width="1"/>
+<text x="233.0" y="1349" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >success-subtle</text>
+<text x="233.0" y="1362" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">green-50</text>
+<rect x="338.0" y="1338" width="24" height="24" rx="6" fill="#ac4d03" stroke="#7f8d9b" stroke-width="1"/>
+<text x="368.0" y="1349" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >warning</text>
+<text x="368.0" y="1362" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">beak-700</text>
+<rect x="473.0" y="1338" width="24" height="24" rx="6" fill="#fef6e4" stroke="#7f8d9b" stroke-width="1"/>
+<text x="503.0" y="1349" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >warning-subtle</text>
+<text x="503.0" y="1362" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">yolk-50</text>
+<rect x="68.0" y="1382" width="24" height="24" rx="6" fill="#cc3430" stroke="#7f8d9b" stroke-width="1"/>
+<text x="98.0" y="1393" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >danger</text>
+<text x="98.0" y="1406" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">red-600</text>
+<rect x="203.0" y="1382" width="24" height="24" rx="6" fill="#fef4f3" stroke="#7f8d9b" stroke-width="1"/>
+<text x="233.0" y="1393" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >danger-subtle</text>
+<text x="233.0" y="1406" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">red-50</text>
+<rect x="338.0" y="1382" width="24" height="24" rx="6" fill="#cc3430" stroke="#7f8d9b" stroke-width="1"/>
+<text x="368.0" y="1393" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >danger-solid</text>
+<text x="368.0" y="1406" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">red-600</text>
+<rect x="473.0" y="1382" width="24" height="24" rx="6" fill="#ffffff" stroke="#7f8d9b" stroke-width="1"/>
+<text x="503.0" y="1393" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >on-danger-solid</text>
+<text x="503.0" y="1406" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">white</text>
+<rect x="68.0" y="1426" width="24" height="24" rx="6" fill="#1d668e" stroke="#7f8d9b" stroke-width="1"/>
+<text x="98.0" y="1437" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >info</text>
+<text x="98.0" y="1450" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">sky-700</text>
+<rect x="203.0" y="1426" width="24" height="24" rx="6" fill="#f0f8fe" stroke="#7f8d9b" stroke-width="1"/>
+<text x="233.0" y="1437" font-size="11" font-weight="600" fill="#19242f" text-anchor="start" >info-subtle</text>
+<text x="233.0" y="1450" font-size="10" font-weight="400" fill="#505e6d" text-anchor="start" font-family="Consolas, ui-monospace, monospace">sky-50</text>
+<rect x="652.0" y="756" width="580.0" height="722" rx="12" fill="#09121c" stroke="#d6dee8" stroke-width="1"/>
+<text x="672.0" y="786" font-size="16" font-weight="700" fill="#f7fafe" text-anchor="start" >Dark</text>
+<text x="672.0" y="816" font-size="10" font-weight="600" fill="#9ba7b4" text-anchor="start" letter-spacing="1">SURFACES</text>
+<rect x="672.0" y="822" width="24" height="24" rx="6" fill="#09121c" stroke="#505e6d" stroke-width="1"/>
+<text x="702.0" y="833" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >bg</text>
+<text x="702.0" y="846" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-950</text>
+<rect x="807.0" y="822" width="24" height="24" rx="6" fill="#19242f" stroke="#505e6d" stroke-width="1"/>
+<text x="837.0" y="833" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >surface</text>
+<text x="837.0" y="846" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-900</text>
+<rect x="942.0" y="822" width="24" height="24" rx="6" fill="#2a3642" stroke="#505e6d" stroke-width="1"/>
+<text x="972.0" y="833" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >surface-raised</text>
+<text x="972.0" y="846" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-800</text>
+<rect x="1077.0" y="822" width="24" height="24" rx="6" fill="#09121c" stroke="#505e6d" stroke-width="1"/>
+<text x="1107.0" y="833" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >surface-sunken</text>
+<text x="1107.0" y="846" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-950</text>
+<rect x="672.0" y="866" width="24" height="24" rx="6" fill="#2a3642" stroke="#505e6d" stroke-width="1"/>
+<text x="702.0" y="877" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >surface-hover</text>
+<text x="702.0" y="890" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-800</text>
+<text x="672.0" y="928" font-size="10" font-weight="600" fill="#9ba7b4" text-anchor="start" letter-spacing="1">LINES &amp; TEXT</text>
+<rect x="672.0" y="934" width="24" height="24" rx="6" fill="#2a3642" stroke="#505e6d" stroke-width="1"/>
+<text x="702.0" y="945" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >border</text>
+<text x="702.0" y="958" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-800</text>
+<rect x="807.0" y="934" width="24" height="24" rx="6" fill="#647383" stroke="#505e6d" stroke-width="1"/>
+<text x="837.0" y="945" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >border-strong</text>
+<text x="837.0" y="958" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-500</text>
+<rect x="942.0" y="934" width="24" height="24" rx="6" fill="#f7fafe" stroke="#505e6d" stroke-width="1"/>
+<text x="972.0" y="945" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >text</text>
+<text x="972.0" y="958" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-50</text>
+<rect x="1077.0" y="934" width="24" height="24" rx="6" fill="#9ba7b4" stroke="#505e6d" stroke-width="1"/>
+<text x="1107.0" y="945" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >text-muted</text>
+<text x="1107.0" y="958" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-300</text>
+<rect x="672.0" y="978" width="24" height="24" rx="6" fill="#85b6f0" stroke="#505e6d" stroke-width="1"/>
+<text x="702.0" y="989" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >link</text>
+<text x="702.0" y="1002" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">blue-300</text>
+<text x="672.0" y="1040" font-size="10" font-weight="600" fill="#9ba7b4" text-anchor="start" letter-spacing="1">BRAND</text>
+<rect x="672.0" y="1046" width="24" height="24" rx="6" fill="#63a0e6" stroke="#505e6d" stroke-width="1"/>
+<text x="702.0" y="1057" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >primary</text>
+<text x="702.0" y="1070" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">blue-400</text>
+<rect x="807.0" y="1046" width="24" height="24" rx="6" fill="#85b6f0" stroke="#505e6d" stroke-width="1"/>
+<text x="837.0" y="1057" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >primary-hover</text>
+<text x="837.0" y="1070" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">blue-300</text>
+<rect x="942.0" y="1046" width="24" height="24" rx="6" fill="#013465" stroke="#505e6d" stroke-width="1"/>
+<text x="972.0" y="1057" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >primary-subtle</text>
+<text x="972.0" y="1070" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">blue-900</text>
+<rect x="1077.0" y="1046" width="24" height="24" rx="6" fill="#09121c" stroke="#505e6d" stroke-width="1"/>
+<text x="1107.0" y="1057" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >on-primary</text>
+<text x="1107.0" y="1070" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-950</text>
+<rect x="672.0" y="1090" width="24" height="24" rx="6" fill="#7cc3ef" stroke="#505e6d" stroke-width="1"/>
+<text x="702.0" y="1101" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >focus-ring</text>
+<text x="702.0" y="1114" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">sky-300</text>
+<text x="672.0" y="1152" font-size="10" font-weight="600" fill="#9ba7b4" text-anchor="start" letter-spacing="1">ACCENT &amp; ATTENTION</text>
+<rect x="672.0" y="1158" width="24" height="24" rx="6" fill="#f8c010" stroke="#505e6d" stroke-width="1"/>
+<text x="702.0" y="1169" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >accent</text>
+<text x="702.0" y="1182" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">yolk-300</text>
+<rect x="807.0" y="1158" width="24" height="24" rx="6" fill="#09121c" stroke="#505e6d" stroke-width="1"/>
+<text x="837.0" y="1169" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >on-accent</text>
+<text x="837.0" y="1182" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-950</text>
+<rect x="942.0" y="1158" width="24" height="24" rx="6" fill="#502d02" stroke="#505e6d" stroke-width="1"/>
+<text x="972.0" y="1169" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >accent-subtle</text>
+<text x="972.0" y="1182" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">yolk-900</text>
+<rect x="1077.0" y="1158" width="24" height="24" rx="6" fill="#fd9950" stroke="#505e6d" stroke-width="1"/>
+<text x="1107.0" y="1169" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >attention</text>
+<text x="1107.0" y="1182" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">beak-400</text>
+<rect x="672.0" y="1202" width="24" height="24" rx="6" fill="#09121c" stroke="#505e6d" stroke-width="1"/>
+<text x="702.0" y="1213" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >on-attention</text>
+<text x="702.0" y="1226" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-950</text>
+<text x="672.0" y="1264" font-size="10" font-weight="600" fill="#9ba7b4" text-anchor="start" letter-spacing="1">MESSAGES</text>
+<rect x="672.0" y="1270" width="24" height="24" rx="6" fill="#0072d2" stroke="#505e6d" stroke-width="1"/>
+<text x="702.0" y="1281" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >bubble-own</text>
+<text x="702.0" y="1294" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">blue-600</text>
+<rect x="807.0" y="1270" width="24" height="24" rx="6" fill="#ffffff" stroke="#505e6d" stroke-width="1"/>
+<text x="837.0" y="1281" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >on-bubble-own</text>
+<text x="837.0" y="1294" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">white</text>
+<rect x="942.0" y="1270" width="24" height="24" rx="6" fill="#2a3642" stroke="#505e6d" stroke-width="1"/>
+<text x="972.0" y="1281" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >bubble-other</text>
+<text x="972.0" y="1294" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-800</text>
+<rect x="1077.0" y="1270" width="24" height="24" rx="6" fill="#f7fafe" stroke="#505e6d" stroke-width="1"/>
+<text x="1107.0" y="1281" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >on-bubble-other</text>
+<text x="1107.0" y="1294" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">slate-50</text>
+<text x="672.0" y="1332" font-size="10" font-weight="600" fill="#9ba7b4" text-anchor="start" letter-spacing="1">STATUS</text>
+<rect x="672.0" y="1338" width="24" height="24" rx="6" fill="#90c19c" stroke="#505e6d" stroke-width="1"/>
+<text x="702.0" y="1349" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >success</text>
+<text x="702.0" y="1362" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">green-300</text>
+<rect x="807.0" y="1338" width="24" height="24" rx="6" fill="#002a11" stroke="#505e6d" stroke-width="1"/>
+<text x="837.0" y="1349" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >success-subtle</text>
+<text x="837.0" y="1362" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">green-950</text>
+<rect x="942.0" y="1338" width="24" height="24" rx="6" fill="#f8c010" stroke="#505e6d" stroke-width="1"/>
+<text x="972.0" y="1349" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >warning</text>
+<text x="972.0" y="1362" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">yolk-300</text>
+<rect x="1077.0" y="1338" width="24" height="24" rx="6" fill="#351a01" stroke="#505e6d" stroke-width="1"/>
+<text x="1107.0" y="1349" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >warning-subtle</text>
+<text x="1107.0" y="1362" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">yolk-950</text>
+<rect x="672.0" y="1382" width="24" height="24" rx="6" fill="#f1988e" stroke="#505e6d" stroke-width="1"/>
+<text x="702.0" y="1393" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >danger</text>
+<text x="702.0" y="1406" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">red-300</text>
+<rect x="807.0" y="1382" width="24" height="24" rx="6" fill="#460103" stroke="#505e6d" stroke-width="1"/>
+<text x="837.0" y="1393" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >danger-subtle</text>
+<text x="837.0" y="1406" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">red-950</text>
+<rect x="942.0" y="1382" width="24" height="24" rx="6" fill="#cc3430" stroke="#505e6d" stroke-width="1"/>
+<text x="972.0" y="1393" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >danger-solid</text>
+<text x="972.0" y="1406" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">red-600</text>
+<rect x="1077.0" y="1382" width="24" height="24" rx="6" fill="#ffffff" stroke="#505e6d" stroke-width="1"/>
+<text x="1107.0" y="1393" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >on-danger-solid</text>
+<text x="1107.0" y="1406" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">white</text>
+<rect x="672.0" y="1426" width="24" height="24" rx="6" fill="#7cc3ef" stroke="#505e6d" stroke-width="1"/>
+<text x="702.0" y="1437" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >info</text>
+<text x="702.0" y="1450" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">sky-300</text>
+<rect x="807.0" y="1426" width="24" height="24" rx="6" fill="#002538" stroke="#505e6d" stroke-width="1"/>
+<text x="837.0" y="1437" font-size="11" font-weight="600" fill="#f7fafe" text-anchor="start" >info-subtle</text>
+<text x="837.0" y="1450" font-size="10" font-weight="400" fill="#9ba7b4" text-anchor="start" font-family="Consolas, ui-monospace, monospace">sky-950</text>
+<text x="48" y="1526" font-size="20" font-weight="600" fill="#19242f" text-anchor="start" >3 · In use</text>
+<rect x="48.0" y="1544" width="580.0" height="250" rx="12" fill="#f7fafe" stroke="#d6dee8" stroke-width="1"/>
+<rect x="64.0" y="1560" width="190" height="218" rx="10" fill="#ffffff"/>
+<rect x="72.0" y="1572" width="174" height="40" rx="8" fill="#f1f7ff"/>
+<circle cx="94.0" cy="1592" r="13" fill="#f8c010"/>
+<text x="116.0" y="1597" font-size="13" font-weight="400" fill="#19242f" text-anchor="start" >Duck Pond</text>
+<circle cx="94.0" cy="1640" r="13" fill="#f1f7ff"/>
+<text x="116.0" y="1645" font-size="13" font-weight="600" fill="#19242f" text-anchor="start" >Alice</text>
+<rect x="214.0" y="1631" width="22" height="18" rx="9" fill="#f88008"/>
+<text x="225.0" y="1644" font-size="11" font-weight="700" fill="#09121c" text-anchor="middle" >3</text>
+<circle cx="94.0" cy="1688" r="13" fill="#f1f7ff"/>
+<text x="116.0" y="1693" font-size="13" font-weight="400" fill="#19242f" text-anchor="start" >Team</text>
+<circle cx="104.0" cy="1614" r="0"/>
+<rect x="270.0" y="1560" width="342.0" height="218" rx="10" fill="#ffffff"/>
+<text x="286.0" y="1584" font-size="14" font-weight="700" fill="#19242f" text-anchor="start" >Duck Pond</text>
+<text x="362.0" y="1584" font-size="12" font-weight="400" fill="#19703c" text-anchor="start" >· 3 online</text>
+<line x1="270.0" x2="612.0" y1="1596" y2="1596" stroke="#d6dee8"/>
+<rect x="286.0" y="1608" width="220" height="34" rx="14" fill="#c8e7fc"/>
+<text x="298.0" y="1630" font-size="13" font-weight="400" fill="#19242f" text-anchor="start" >Anyone up for lunch?</text>
+<text x="514.0" y="1630" font-size="11" font-weight="400" fill="#505e6d" text-anchor="start" >12:01</text>
+<rect x="416.0" y="1650" width="180" height="34" rx="14" fill="#0072d2"/>
+<text x="428.0" y="1672" font-size="13" font-weight="400" fill="#ffffff" text-anchor="start" >Quack! On my way</text>
+<rect x="286.0" y="1692" width="310.0" height="30" rx="8" fill="#fef6e4"/>
+<text x="298.0" y="1712" font-size="13" font-weight="400" fill="#19242f" text-anchor="start" >@Paweł bring the bread</text>
+<rect x="286.0" y="1734" width="230.0" height="30" rx="15" fill="#f7fafe" stroke="#7f8d9b" stroke-width="1"/>
+<text x="302.0" y="1754" font-size="13" font-weight="400" fill="#505e6d" text-anchor="start" >Message…</text>
+<rect x="526.0" y="1734" width="70" height="30" rx="15" fill="#0072d2"/>
+<text x="561.0" y="1754" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" >Send</text>
+<rect x="652.0" y="1544" width="580.0" height="250" rx="12" fill="#09121c" stroke="#d6dee8" stroke-width="1"/>
+<rect x="668.0" y="1560" width="190" height="218" rx="10" fill="#19242f"/>
+<rect x="676.0" y="1572" width="174" height="40" rx="8" fill="#2a3642"/>
+<circle cx="698.0" cy="1592" r="13" fill="#f8c010"/>
+<text x="720.0" y="1597" font-size="13" font-weight="400" fill="#f7fafe" text-anchor="start" >Duck Pond</text>
+<circle cx="698.0" cy="1640" r="13" fill="#013465"/>
+<text x="720.0" y="1645" font-size="13" font-weight="600" fill="#f7fafe" text-anchor="start" >Alice</text>
+<rect x="818.0" y="1631" width="22" height="18" rx="9" fill="#fd9950"/>
+<text x="829.0" y="1644" font-size="11" font-weight="700" fill="#09121c" text-anchor="middle" >3</text>
+<circle cx="698.0" cy="1688" r="13" fill="#013465"/>
+<text x="720.0" y="1693" font-size="13" font-weight="400" fill="#f7fafe" text-anchor="start" >Team</text>
+<circle cx="708.0" cy="1614" r="0"/>
+<rect x="874.0" y="1560" width="342.0" height="218" rx="10" fill="#19242f"/>
+<text x="890.0" y="1584" font-size="14" font-weight="700" fill="#f7fafe" text-anchor="start" >Duck Pond</text>
+<text x="966.0" y="1584" font-size="12" font-weight="400" fill="#90c19c" text-anchor="start" >· 3 online</text>
+<line x1="874.0" x2="1216.0" y1="1596" y2="1596" stroke="#2a3642"/>
+<rect x="890.0" y="1608" width="220" height="34" rx="14" fill="#2a3642"/>
+<text x="902.0" y="1630" font-size="13" font-weight="400" fill="#f7fafe" text-anchor="start" >Anyone up for lunch?</text>
+<text x="1118.0" y="1630" font-size="11" font-weight="400" fill="#9ba7b4" text-anchor="start" >12:01</text>
+<rect x="1020.0" y="1650" width="180" height="34" rx="14" fill="#0072d2"/>
+<text x="1032.0" y="1672" font-size="13" font-weight="400" fill="#ffffff" text-anchor="start" >Quack! On my way</text>
+<rect x="890.0" y="1692" width="310.0" height="30" rx="8" fill="#502d02"/>
+<text x="902.0" y="1712" font-size="13" font-weight="400" fill="#f7fafe" text-anchor="start" >@Paweł bring the bread</text>
+<rect x="890.0" y="1734" width="230.0" height="30" rx="15" fill="#09121c" stroke="#647383" stroke-width="1"/>
+<text x="906.0" y="1754" font-size="13" font-weight="400" fill="#9ba7b4" text-anchor="start" >Message…</text>
+<rect x="1130.0" y="1734" width="70" height="30" rx="15" fill="#63a0e6"/>
+<text x="1165.0" y="1754" font-size="13" font-weight="600" fill="#09121c" text-anchor="middle" >Send</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiZTgwNDUyNS0zZTgzLTQ0MDEtYjVhMi03NjQ5M2I3MDY4NDQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJoYUeRyb+Wm6+0lwrAp0wwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2ZmFmMmU1Mi02M2ZkLTQ3YzktOWU3My04Y2Q2NzhkODdjNzlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNojo923EI1pbT6oyIFQ8kmggAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg7wHj9/Gd1e4fYoqSJGAwf+J3OkosZDVf1wkssG0EjzykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCygngrMJNYSSC3b4yxv7uMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIITeei5SZaCiFDZstZ47Djy8rniKUz+flSywrwt3C3VzZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GdZcZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJlODA0NTI1LTNlODMtNDQwMS1iNWEyLTc2NDkzYjcwNjg0NC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjg1YmM3ZjU2LWMwMDgtNGE3Yi05Yzk3LWYxMDM0MTBlY2U5ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDvAeP38Z3V7h9iipIkYDB/4nc6SixkNV/XCSywbQSPPKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggcb8D7JQF9sZC7FQo1XBMPADYs034nBlDTvSBCOo0OzWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggMn+xrqXWJ9GMc+7SvsUp6w/wWfjew2yeucfQeXFV5HZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOpGM/pJicqfEO7dPf1tmllycb4F2whfTtyzBiWl/YnchFJcuqavGn5XwMuqD0cSlR04Ln5L6aqz3XXuifUY/3M=</c2pa:manifest></metadata></svg>
